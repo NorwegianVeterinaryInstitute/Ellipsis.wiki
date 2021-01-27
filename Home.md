@@ -1,0 +1,8 @@
+![Logo](https://github.com/NorwegianVeterinaryInstitute/Ellipsis/blob/master/logo.png)
+
+### Hybrid assembly, plasmid prediction, and resistance and virulence gene detection pipeline
+
+Content:
+* Pipeline description and workflows
+* Usage and config file parameters
+* Output file descriptions
