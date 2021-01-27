@@ -4,5 +4,5 @@
 
 Content:
 * [Pipeline description and workflows](https://github.com/NorwegianVeterinaryInstitute/Ellipsis/wiki/Pipeline-description-and-workflows)
-* Usage and config file parameters
+* [Usage and config file parameters](https://github.com/NorwegianVeterinaryInstitute/Ellipsis/wiki/Usage-and-config-file-parameters)
 * Output file descriptions
