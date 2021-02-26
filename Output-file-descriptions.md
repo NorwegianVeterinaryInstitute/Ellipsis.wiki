@@ -16,3 +16,6 @@ This report list results from the mash analysis in MOB-Suite, as well as predict
 
 ### Resfinder/virfinder/plasmidfinder reports
 These reports contain the detailed results for each hit in the respective databases.
+
+### MultiQC-reports
+When running either the hybrid assembly workflow with trimming or the illumina assembly workflow, one MultiQC report is generated before trimming and one after. If running the hybrid assembly workflow without trimming, one MultiQC report will be generated from the raw reads.
