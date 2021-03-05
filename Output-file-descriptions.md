@@ -17,5 +17,9 @@ This report list results from the mash analysis in MOB-Suite, as well as predict
 ### Resfinder/virfinder/plasmidfinder reports
 These reports contain the detailed results for each hit in the respective databases.
 
-### MultiQC-reports
+### MultiQC reports
 When running either the hybrid assembly workflow with trimming or the illumina assembly workflow, one MultiQC report is generated before trimming and one after. If running the hybrid assembly workflow without trimming, one MultiQC report will be generated from the raw reads.
+
+### ARIBA reports
+These reports contain presence-absence results from the ARIBA resistance- and virulence gene analysis on an isolate level. Here, a 1 means the gene is present and passed quality checks, a 1* means the gene was identified, but did not pass quality checks, and 0 means the gene was not identified. 
+The R script that analyses the reports from ARIBA accepts certain [flags](https://github.com/sanger-pathogens/ariba/wiki/Task:-flag), to quality check the results. These flags are given to describe certain factors regarding the analysis, such as if the local assembly of the gene in question was broken, or if the gene was incomplete. Therefore, a 1* in the result file should be interpreted with caution, as it may only have detected half a gene or a broken gene, or some other issue.
